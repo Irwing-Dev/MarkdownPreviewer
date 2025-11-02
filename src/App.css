@@ -1,2 +1,41 @@
+@import url('https://fonts.googleapis.com/css?family=Russo+One');
+@import url('font-awesome/css/font-awesome.min.css');
+
 @import "tailwindcss";
 
+
+:root {
+    --background-color-body: #87B5B5;
+    --header-div-color: #4AA3A3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Russo One', sans-serif;
+    height: 100vh;
+    width: 100vw;
+    background-color: var(--background-color-body);
+}
+
+.fa {
+    display: inline-block;
+    font: normal normal normal 14px/1 FontAwesome;
+    font-size: inherit;
+    text-rendering: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-smoothing: grayscale;
+}
+
+.fa-free-code-camp:before {
+    content: "\f2c5";
+}
+
+.fa-arrows-alt:before {
+    content: "\f0b2";
+}
