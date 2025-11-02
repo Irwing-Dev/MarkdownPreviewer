@@ -1,6 +1,7 @@
 import './App.css'
+import 'font-awesome/css/font-awesome.min.css';
 
-import { useState } from 'react'
+import { useState } from 'react';
 import MarkDownPreview from "@uiw/react-markdown-preview";
 
 const defaultMessage = `# Welcome to my React Markdown Previewer!
@@ -74,12 +75,12 @@ const App: React.FC = () => {
   const expandPreviewerDiv = () => {
     if (document.querySelector("#expand-previewer")?.getAttribute("id") == "expand-previewer") {
       document.querySelector("#editor-section")?.setAttribute("class", "hidden");
-      document.querySelector(".markdown-div")?.setAttribute("class", "markdown-div h-screen");
+      document.querySelector(".markdown-div")?.setAttribute("class", "wmde-markdown wmde-markdown-color shadow-[1px_1px_10px_2px_#3a5f5f] markdown-div h-screen");
       document.querySelector(".fa-arrows-alt")?.setAttribute("class", "fa fa-compress");
       document.querySelector("#expand-previewer")?.setAttribute("id", "shrink-previewer");
     } else {
       document.querySelector("#editor-section")?.setAttribute("class", "w-4/5 sm:w-2/6");
-      document.querySelector(".markdown-div")?.setAttribute("class", "markdown-div");
+      document.querySelector(".markdown-div")?.setAttribute("class", "wmde-markdown wmde-markdown-color shadow-[1px_1px_10px_2px_#3a5f5f] markdown-div");
       document.querySelector(".fa-compress")?.setAttribute("class", "fa fa-arrows-alt");
       document.querySelector("#shrink-previewer")?.setAttribute("id", "expand-previewer");
 
